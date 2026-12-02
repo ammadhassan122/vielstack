@@ -1,0 +1,18 @@
+{
+  "name": "demo-victim-app",
+  "version": "0.1.0",
+  "description": "Sample store protected by MirageShield",
+  "type": "commonjs",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm install --prefix ../packages/vielstack-middleware",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "vielstack-middleware": "file:../packages/vielstack-middleware"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "vielstack-middleware",
+  "version": "0.1.0",
+  "description": "MirageShield: Express middleware that detects attacks and answers them with convincing decoy responses",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/scanner.test.js test/middleware.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "groq-sdk": "^1.6.0"
+  },
+  "private": true
+}
